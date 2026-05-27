@@ -1,0 +1,140 @@
+
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    /* Premium "Deep Cyber" Indigo Gradient */
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #2e1065 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* App Layout Control Frame */
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Transforming the SVG into a Circular Progress Ring */
+#progressBarContainer {
+    width: 200px !important;  
+    height: 200px !important; 
+    margin-bottom: 20px;
+    position: relative;
+    
+    /* Dark translucent center mimicking a premium smartwatch dial */
+    background: rgba(0, 0, 0, 0.25);
+    
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.15); /* Outer tracker ring */
+    
+    /* Radial mask to hollow out the center and create the ring shape */
+    -webkit-mask: radial-gradient(circle, transparent 65%, black 66%);
+    mask: radial-gradient(circle, transparent 65%, black 66%);
+}
+
+#progressBar {
+    fill: white !important; /* Converts original dot pattern to solid white fill */
+    width: 100% !important;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: height 0.3s ease-out; /* Smooth vertical fluid movement */
+}
+
+/* Clock Display Spacing Frame */
+#clock {
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+#clock p {
+    font-size: 4.5rem;
+    font-weight: 500;
+    letter-spacing: -1px;
+    color: white;
+}
+
+/* Selection Input Form System Grid */
+#content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 50px;
+}
+
+/* Styled Input Fields */
+.selector {
+    background-color: white;
+    color: #475569; /* Slightly darker slate text for better readability */
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-size: 15px;
+    width: 100%;
+    outline: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    
+    /* Drops native system dropdown arrows */
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Lower Controls Alignment Row */
+.buttonSection {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 450px;
+    margin-top: 10px;
+}
+
+/* Highly Curvature Rounded White Push Buttons */
+.roundButton {
+    background-color: white;
+    color: #6366f1; /* Modern indigo accent text color to match the background */
+    border: none;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+/* Button Click/Hover Feedback Effects */
+.roundButton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+}
+
+.roundButton:active {
+    transform: scale(0.98);
+}
